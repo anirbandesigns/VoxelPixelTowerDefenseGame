@@ -1,0 +1,10 @@
+{
+  "description": "Watch an endlessly running voxel tower defense battle with evolving waves, automated defenses, and immersive cinematic views—no input required.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
